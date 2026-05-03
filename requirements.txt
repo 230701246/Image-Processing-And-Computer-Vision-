@@ -1,0 +1,15 @@
+# ═══════════════════════════════════════════════════════════════════════
+#  Dependencies for Urban Fire & Smoke Incident Detection
+# ═══════════════════════════════════════════════════════════════════════
+#
+#  Install:  pip install -r requirements.txt
+#
+#  Core Computer Vision & Numerical Computing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+#  Progress bars for batch processing
+tqdm>=4.65.0
+
+#  (Optional) GPU-accelerated OpenCV – uncomment if CUDA is available
+# opencv-contrib-python>=4.8.0
